@@ -1,4 +1,4 @@
-import backgroundImage from "../assets/home/who-we-are/background.webp"
+import backgroundImage from "../assets/carousel/teamCarousel/fullTeam2026.webp"
 import "./WhoWeAreSection.css"
 
 const focusAreas = [
@@ -49,7 +49,7 @@ const WhoWeAreSection = () => {
           <div className="who-we-are__media-card">
             <img src={backgroundImage} alt="" loading="lazy" />
             <div className="who-we-are__media-note">
-              <span>UBC UAS 2025/2026 Roster</span>
+              <span>UBC UAS 2026-27 Roster</span>
             </div>
           </div>
         </div>
