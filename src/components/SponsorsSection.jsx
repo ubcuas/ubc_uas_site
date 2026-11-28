@@ -14,10 +14,12 @@ import simnetLogo from '../assets/pages/sponsorship/simnet.webp'
 import stickerMuleLogo from '../assets/pages/sponsorship/sticker-mule.svg'
 import rockWestCompositesLogo from '../assets/pages/sponsorship/rock-west-composites.webp'
 import actuonixLogo from '../assets/pages/sponsorship/actuonix.webp'
+import caddxLogo from '../assets/pages/sponsorship/caddx-logo.webp'
 
 const sponsorLogos = [
   apscLogo,
   onshapeLogo,
+  caddxLogo,
   altiumLogo,
   atlassianLogo,
   coastalDroneLogo,
