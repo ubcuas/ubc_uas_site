@@ -3,34 +3,41 @@ import './SponsorsSection.css'
 
 import apscLogo from '../assets/pages/sponsorship/apsc-logo.webp'
 import onshapeLogo from '../assets/pages/sponsorship/onshape-colour.svg'
-import altiumLogo from '../assets/pages/sponsorship/altium-black.svg'
-import atlassianLogo from '../assets/pages/sponsorship/atlassian-blue.svg'
-import coastalDroneLogo from '../assets/pages/sponsorship/coastal-drone.webp'
-import walterGageLogo from '../assets/pages/sponsorship/walter-gage.svg'
 import cubepilotLogo from '../assets/pages/sponsorship/cubepilot.webp'
+import atlassianLogo from '../assets/pages/sponsorship/atlassian-blue.svg'
+import altiumLogo from '../assets/pages/sponsorship/altium-black.svg'
+import walterGageLogo from '../assets/pages/sponsorship/walter-gage.svg'
+import coastalDroneLogo from '../assets/pages/sponsorship/coastal-drone.webp'
+import caddxLogo from '../assets/pages/sponsorship/caddx-logo.webp'
+import actuonixLogo from '../assets/pages/sponsorship/actuonix.webp'
+import realsenseLogo from '../assets/pages/sponsorship/realsense.webp'
+import tMotorLogo from '../assets/pages/sponsorship/t-motor.webp'
+import tattuLogo from '../assets/pages/sponsorship/tattu.webp'
 import zaberLogo from '../assets/pages/sponsorship/zaber.webp'
 import dockerLogo from '../assets/pages/sponsorship/docker-blue.svg'
 import simnetLogo from '../assets/pages/sponsorship/simnet.webp'
 import stickerMuleLogo from '../assets/pages/sponsorship/sticker-mule.svg'
 import rockWestCompositesLogo from '../assets/pages/sponsorship/rock-west-composites.webp'
-import actuonixLogo from '../assets/pages/sponsorship/actuonix.webp'
-import caddxLogo from '../assets/pages/sponsorship/caddx-logo.webp'
 
+// Ordered by tier (Title, Gold, Silver, Bronze, Contributor), matching the Sponsorship page
 const sponsorLogos = [
   apscLogo,
   onshapeLogo,
-  caddxLogo,
-  altiumLogo,
-  atlassianLogo,
-  coastalDroneLogo,
-  walterGageLogo,
   cubepilotLogo,
+  atlassianLogo,
+  altiumLogo,
+  walterGageLogo,
+  coastalDroneLogo,
+  caddxLogo,
   zaberLogo,
+  actuonixLogo,
+  realsenseLogo,
+  tMotorLogo,
+  tattuLogo,
   dockerLogo,
   simnetLogo,
   stickerMuleLogo,
   rockWestCompositesLogo,
-  actuonixLogo,
 ]
 
 const SponsorsSection = () => {
