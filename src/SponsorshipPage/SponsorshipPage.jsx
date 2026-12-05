@@ -1,19 +1,85 @@
 import sponsorshipPackage from '../assets/documents/UAS-Sponsorship-Package-2026-2027.pdf'
 import apscLogo from '../assets/pages/sponsorship/apsc-logo.webp'
 import onshapeLogo from '../assets/pages/sponsorship/onshape-colour.svg'
-import altiumLogo from '../assets/pages/sponsorship/altium-black.svg'
-import atlassianLogo from '../assets/pages/sponsorship/atlassian-blue.svg'
-import coastalDroneLogo from '../assets/pages/sponsorship/coastal-drone.webp'
-import walterGageLogo from '../assets/pages/sponsorship/walter-gage.svg'
 import cubepilotLogo from '../assets/pages/sponsorship/cubepilot.webp'
+import atlassianLogo from '../assets/pages/sponsorship/atlassian-blue.svg'
+import altiumLogo from '../assets/pages/sponsorship/altium-black.svg'
+import walterGageLogo from '../assets/pages/sponsorship/walter-gage.svg'
+import coastalDroneLogo from '../assets/pages/sponsorship/coastal-drone.webp'
+import caddxLogo from '../assets/pages/sponsorship/caddx-logo.webp'
+import actuonixLogo from '../assets/pages/sponsorship/actuonix.webp'
+import realsenseLogo from '../assets/pages/sponsorship/realsense.webp'
+import tMotorLogo from '../assets/pages/sponsorship/t-motor.webp'
+import tattuLogo from '../assets/pages/sponsorship/tattu.webp'
 import zaberLogo from '../assets/pages/sponsorship/zaber.webp'
 import dockerLogo from '../assets/pages/sponsorship/docker-blue.svg'
 import simnetLogo from '../assets/pages/sponsorship/simnet.webp'
 import stickerMuleLogo from '../assets/pages/sponsorship/sticker-mule.svg'
 import rockWestCompositesLogo from '../assets/pages/sponsorship/rock-west-composites.webp'
-import actuonixLogo from '../assets/pages/sponsorship/actuonix.webp'
 import '../styles/info-page.css'
 import './SponsorshipPage.css'
+
+const sponsorTiers = [
+  {
+    id: 'title',
+    heading: 'Title Sponsors',
+    sponsors: [
+      {
+        name: 'The University of British Columbia Faculty of Applied Science',
+        href: 'https://apsc.ubc.ca',
+        logo: apscLogo,
+      },
+      { name: 'Onshape', href: 'https://onshape.com', logo: onshapeLogo },
+    ],
+  },
+  {
+    id: 'gold',
+    heading: 'Gold Sponsors',
+    sponsors: [
+      { name: 'CubePilot', href: 'https://cubepilot.org', logo: cubepilotLogo },
+      { name: 'Atlassian', href: 'https://atlassian.com', logo: atlassianLogo },
+      { name: 'Altium', href: 'https://altium.com', logo: altiumLogo },
+      {
+        name: 'Walter H. Gage Memorial Fund',
+        href: 'https://vpstudents.ubc.ca/walter-gage',
+        logo: walterGageLogo,
+      },
+      { name: 'Coastal Drone', href: 'https://coastaldrone.co', logo: coastalDroneLogo },
+    ],
+  },
+  {
+    id: 'silver',
+    heading: 'Silver Sponsors',
+    sponsors: [
+      { name: 'Caddx', href: 'https://www.caddxfpv.com', logo: caddxLogo },
+      { name: 'Zaber', href: 'https://zaber.com', logo: zaberLogo },
+    ],
+  },
+  {
+    id: 'bronze',
+    heading: 'Bronze Sponsors',
+    sponsors: [
+      { name: 'Actuonix', href: 'https://www.actuonix.com', logo: actuonixLogo },
+      { name: 'RealSense', href: 'https://www.realsenseai.com', logo: realsenseLogo },
+      { name: 'T-Motor', href: 'https://uav-en.tmotor.com', logo: tMotorLogo },
+      { name: 'Tattu', href: 'https://www.tattuworld.com', logo: tattuLogo },
+      { name: 'Docker', href: 'https://docker.com', logo: dockerLogo },
+      { name: 'Simnet', href: 'https://simnet.aero', logo: simnetLogo },
+    ],
+  },
+  {
+    id: 'contributor',
+    heading: 'Contributor',
+    sponsors: [
+      { name: 'Sticker Mule', href: 'https://stickermule.com', logo: stickerMuleLogo },
+      {
+        name: 'Rock West Composites',
+        href: 'https://rockwestcomposites.com',
+        logo: rockWestCompositesLogo,
+      },
+    ],
+  },
+]
 
 const SponsorshipPage = () => {
   return (
@@ -84,203 +150,31 @@ const SponsorshipPage = () => {
             Current Sponsors
           </h2>
 
-          <div className="sponsor-tiers__tier" aria-labelledby="title-sponsors-heading">
-            <h3 className="sponsor-tiers__tier-title" id="title-sponsors-heading">
-              Title Sponsors
-            </h3>
-            <ul className="sponsor-tiers__logos sponsor-tiers__logos--title">
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://apsc.ubc.ca"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img
-                    className="sponsor-tiers__image"
-                    src={apscLogo}
-                    alt="The University of British Columbia Faculty of Applied Science"
-                  />
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div className="sponsor-tiers__tier" aria-labelledby="gold-sponsors-heading">
-            <h3 className="sponsor-tiers__tier-title" id="gold-sponsors-heading">
-              Gold Sponsors
-            </h3>
-            <ul className="sponsor-tiers__logos sponsor-tiers__logos--gold">
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://onshape.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img
-                    className="sponsor-tiers__image"
-                    src={onshapeLogo}
-                    alt="Onshape"
-                  />
-                </a>
-              </li>
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://altium.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img
-                    className="sponsor-tiers__image"
-                    src={altiumLogo}
-                    alt="Altium"
-                  />
-                </a>
-              </li>
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://atlassian.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img
-                    className="sponsor-tiers__image"
-                    src={atlassianLogo}
-                    alt="Atlassian"
-                  />
-                </a>
-              </li>
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://coastaldrone.co"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img
-                    className="sponsor-tiers__image"
-                    src={coastalDroneLogo}
-                    alt="Coastal Drone"
-                  />
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div className="sponsor-tiers__tier" aria-labelledby="silver-sponsors-heading">
-            <h3 className="sponsor-tiers__tier-title" id="silver-sponsors-heading">
-              Silver Sponsors
-            </h3>
-            <ul className="sponsor-tiers__logos sponsor-tiers__logos--silver">
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://vpstudents.ubc.ca/walter-gage"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img className="sponsor-tiers__image" src={walterGageLogo} alt="Walter Gage" />
-                </a>
-              </li>
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://cubepilot.org"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img className="sponsor-tiers__image" src={cubepilotLogo} alt="CubePilot" />
-                </a>
-              </li>
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://zaber.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img className="sponsor-tiers__image" src={zaberLogo} alt="Zaber" />
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div className="sponsor-tiers__tier" aria-labelledby="bronze-sponsors-heading">
-            <h3 className="sponsor-tiers__tier-title" id="bronze-sponsors-heading">
-              Bronze Sponsors
-            </h3>
-            <ul className="sponsor-tiers__logos sponsor-tiers__logos--bronze">
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://docker.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img className="sponsor-tiers__image" src={dockerLogo} alt="Docker" />
-                </a>
-              </li>
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://simnet.aero"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img className="sponsor-tiers__image" src={simnetLogo} alt="Simnet" />
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div className="sponsor-tiers__tier" aria-labelledby="contributor-sponsors-heading">
-            <h3 className="sponsor-tiers__tier-title" id="contributor-sponsors-heading">
-              Contributor
-            </h3>
-            <ul className="sponsor-tiers__logos sponsor-tiers__logos--contributor">
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://stickermule.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img
-                    className="sponsor-tiers__image"
-                    src={stickerMuleLogo}
-                    alt="Sticker Mule"
-                  />
-                </a>
-              </li>
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://rockwestcomposites.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img
-                    className="sponsor-tiers__image"
-                    src={rockWestCompositesLogo}
-                    alt="Rock West Composites"
-                  />
-                </a>
-              </li>
-              <li>
-                <a
-                  className="sponsor-tiers__link"
-                  href="https://www.actuonix.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img className="sponsor-tiers__image" src={actuonixLogo} alt="Actuonix" />
-                </a>
-              </li>
-            </ul>
-          </div>
+          {sponsorTiers.map(tier => (
+            <div
+              key={tier.id}
+              className="sponsor-tiers__tier"
+              aria-labelledby={`${tier.id}-sponsors-heading`}
+            >
+              <h3 className="sponsor-tiers__tier-title" id={`${tier.id}-sponsors-heading`}>
+                {tier.heading}
+              </h3>
+              <ul className={`sponsor-tiers__logos sponsor-tiers__logos--${tier.id}`}>
+                {tier.sponsors.map(sponsor => (
+                  <li key={sponsor.name}>
+                    <a
+                      className="sponsor-tiers__link"
+                      href={sponsor.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <img className="sponsor-tiers__image" src={sponsor.logo} alt={sponsor.name} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
     </>
